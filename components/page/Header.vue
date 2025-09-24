@@ -1,4 +1,4 @@
-<!-- <script setup slang="ts">
+<script setup slang="ts">
 defineProps({
     title: String,
     }
@@ -19,4 +19,4 @@ defineProps({
             </div>
         </section>
     </main>
-</template> -->
+</template>

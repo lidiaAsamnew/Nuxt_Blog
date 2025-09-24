@@ -1,4 +1,4 @@
-<!-- <script slang="ts" setup>
+<script slang="ts" setup>
 import { NuxtLink } from '#components';
 
 </script>
@@ -12,4 +12,4 @@ import { NuxtLink } from '#components';
           </ul>
         </div>
     </nav>
-</template> -->
+</template>

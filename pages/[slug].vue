@@ -1,6 +1,6 @@
-<!-- <script slang="ts" setup>
+<script slang="ts" setup>
 const {params} = useRoute();
 </script>
 <template>
     {{ params }}
-</template> -->
+</template>

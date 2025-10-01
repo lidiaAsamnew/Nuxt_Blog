@@ -18,20 +18,14 @@
     <!--blog grid start-->
     <section class="container py-16">
       <div class="grid sm:grid-cols-3 gap-5">
-        <div v-for="i in 9" :key="i" class="col-span-1 shadow-lg">
-          <!--blog image-->
-          <div class="w-full h-[180px] relative">
-            <img src="assets/images/chocolate.jpg" alt="" class="w-full h-full absolute object-cover"/>
-          </div>
-          <!--blog contents-->
-          <div class="p-5">
-            <h3 class="text-xl font-semibold mb-3">Blog Title</h3>
-          <p class="text-sm mb-3">
-            Duis efficitur risus a dolor iaculis dignissim. Cras ut euismod lorem. Ut auctor, erat et ullamcorper faucibus, erat magna finibus erat, a imperdiet ante turpis vel nisl. 
-          </p>
-          <NuxtLink to="/${i}">Read More</NuxtLink>
-          </div>
-        </div>
+       <BlogCard
+        v-for="i in 9" 
+        :key="i"
+        title="Lidia's Blog"
+        excerpt="This is a sample excerpt for the blog post. This is just a demo text."
+        image="assets/images/chocolate.jpg"
+        slug="lidia-asam"
+        />  
       </div>
     </section>
      <!--blog grid ends-->
